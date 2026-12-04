@@ -1,4 +1,4 @@
-# Windows 学生统一单独安装 Python 和 SUMO 1.27.1。
-# 框架可直接使用 SUMO_HOME/tools；仅缺少 Python 接口时安装以下依赖。
+# SUMO must be installed separately.
+# These Python interfaces are optional when SUMO_HOME/tools is available.
 traci==1.27.1
 sumolib==1.27.1

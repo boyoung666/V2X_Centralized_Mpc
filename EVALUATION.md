@@ -1,85 +1,80 @@
-# 正式评测：按指标比较
+# Evaluation Protocol
 
-此方案依据课程 HTML 的 TTS / 吞吐 / 平顺性 / 实时性指标，以及教师确认的统一实验条件。
-不设置指标权重、百分制分数或加权总排名。具体种子、渗透率和场景参数是统一教学约定，HTML 未规定这些数值。
+Evaluate traffic efficiency, throughput, smoothness, and computational latency separately. There is no weighted score or combined ranking.
 
-## 统一实验条件
+## Fixed benchmark matrix
 
-| 项目 | 条件 |
-|---|---|
-| 随机种子 | 42、43、44，全部运行 |
-| CAV 渗透率 | 20%、40%、60%；单次调试默认仍为 40% |
-| 场景 | 正常、停驶事故两类 |
-| 需求 | 主线 3600 veh/h；匝道使用随库提供的脉冲，总计 2450 辆 |
-| 仿真 | 1800s 需求 + 最多 900s 排空，步长 0.1s |
-| 事故 | 600s 起在 main_merge1_1 按统一安全规则选择车辆，停驶 300s；保留实际触发时刻与车辆 ID |
-| 软件 / 硬件 | 同一台 Windows 电脑、同一 Python / SUMO 版本及公共框架，顺序无 GUI 运行 |
+| Setting | Value |
+| --- | --- |
+| Random seeds | 42, 43, 44 |
+| CAV penetration | 20%, 40%, 60% |
+| Scenarios | Normal traffic and a stopped-vehicle incident |
+| Demand | Mainline 3600 veh/h plus pulsed ramp demand; 2450 scheduled vehicles |
+| Duration | 1800 s demand plus up to 900 s clearance |
+| Simulation step | 0.1 s |
+| Incident | Request a suitable vehicle on main_merge1_1 at or after 600 s; stop it for 300 s |
+| Execution | Same machine, Python/SUMO versions, framework, and scenario; sequential headless runs |
 
-每个控制器 18 个条件。baseline + 三组全部完成算法时共 72 轮。
-教师将三组的 group 文件放入同一套公共框架统一运行，评测期间保持框架和场景文件不变。
-先对每个种子匹配对应基线，再在相同渗透率、相同场景内汇总三个种子的结果，不选择最佳种子。
-算法有随机性时，应在自己的 group 文件中明确、固定并报告内部随机种子。
-不要并行运行正式算法批测或在测试过程中修改公共框架 / 场景；时延对主机负载敏感。
+Each controller has 18 conditions. Comparing baseline with the centralized controller requires 36 runs. Match each algorithm run to the baseline with the same condition before aggregating seeds. Do not select the best seed or combine unrelated batches.
 
-## 执行命令
+Freeze source and scenario files during a benchmark. Report any internal random seed. Avoid concurrent benchmarking because latency depends on host load.
 
-PowerShell 中先运行基线的 18 个条件：
+## Commands
+
+The following commands are manual entry points; current experiment execution is paused.
 
 ```powershell
 python run_experiments.py --formal --controllers baseline
-```
-
-完成自己算法、将 `algorithm_implemented=True` 后，例如第一组：
-
-```powershell
 python run_experiments.py --formal --controllers group1
 ```
 
-正式模式自动加入 baseline，运行固定种子、固定渗透率和两类场景；拒绝更改这些条件。
-教师统一验收三组时使用 `--controllers baseline group1 group2 group3`。
-没有 `--formal` 的批测保留自定义参数能力，用于短时调试，不作为完整正式评测。
+Formal mode automatically includes baseline and enforces the fixed matrix. Without `--formal`, batch settings are configurable for debugging. Unimplemented extension templates are not valid performance methods.
 
-每次批测在 `results/formal/batch_<时间>_<编号>/` 新建目录，避免不同批次、正常 / 事故或重复结果混在一起：
+Each invocation creates a separate batch directory under `results/formal/`:
 
-- `batch_plan.json`：完整计划，包含每个条件及预期运行数。
-- `comparison.csv`：每轮原始指标、事故条件、需求 / 场景指纹；完成一轮立即写入。
-- 各轮目录：完整 summary / metrics / tripinfo / 日志。
-- `failed_runs.json`：发生异常时保留失败条件，其余条件继续运行；有运行异常时批测退出码为 1。
-- `metric_comparison/paired_metrics.csv`：逐种子相同条件配对的原始指标、对应基线和改善百分比。
-- `metric_comparison/aggregate_metrics.csv`：按组别 / 渗透率 / 场景汇总算法、对应基线和改善率，报告三个种子的均值和样本标准差。
-- `metric_comparison/report_status.json`：有效配对数量、无效原因及计划中缺失的条件；只运行基线时没有算法比较行。
+| Artifact | Contents |
+| --- | --- |
+| batch_plan.json | Expected conditions and run count |
+| comparison.csv | Per-run metrics, identifiers, scenario and demand fingerprints |
+| Individual run directories | Summary, time series, trip records, detectors, demand, warnings |
+| failed_runs.json | Failed conditions; remaining runs continue |
+| metric_comparison/paired_metrics.csv | Same-condition baseline/algorithm values and improvements |
+| metric_comparison/aggregate_metrics.csv | Per-penetration/scenario means and sample standard deviations |
+| metric_comparison/report_status.json | Valid pairs, missing conditions, and invalidity reasons |
 
-也可以重新汇总单次批测目录：
+Refresh a completed batch report with:
 
 ```powershell
-python compare_results.py "results\formal\batch_<时间>_<编号>"
+python compare_results.py "results/formal/<batch-directory>"
 ```
 
-## 指标比较口径
+## Metric definitions
 
-| 指标 | 方向及报告方式 |
-|---|---|
-| TTS（veh·h） | 主要交通效果指标，越低越好；含在网出行时间和入口等待 |
-| 总延误（veh·s） | 越低越好；SUMO timeLoss 加入口等待，与 TTS 分开 |
-| 吞吐（veh/h） | 越高越好；统一计算 0–1800s 内到达数量，不把排空时间改变为分母 |
-| 速度标准差（m/s） | 越低越好；按每步在网车速空间标准差作时间平均 |
-| 急刹率（次/千辆） | 越低越好；进入加速度 < -3.5m/s² 的一次连续急刹算一个事件 |
-| 计算时延（ms） | 原值报告均值 / P95 / 最大值，不用空基线的极小耗时计算改善百分比 |
+| Metric | Definition | Direction |
+| --- | --- | --- |
+| TTS (veh-h) | Vehicle time in the network plus waiting after planned departure but before insertion, integrated at 0.1 s | Lower |
+| Total delay (veh-s) | SUMO timeLoss plus entry waiting | Lower |
+| Throughput (veh/h) | Arrivals in the 0-1800 s demand window divided by that window duration, scaled to one hour | Higher |
+| Speed standard deviation (m/s) | Time average of the per-step spatial speed standard deviation of active vehicles | Lower |
+| Hard-braking rate | Entries into acceleration below -3.5 m/s² per 1000 departed vehicles; a continuous episode counts once | Lower |
+| Callback latency (ms) | Per-step controller callback wall time; mean, P95, and maximum | Report absolute values |
 
-对越低越好的指标：改善率 = (基线值 − 算法值) / 基线值 × 100%。
-对吞吐：改善率 = (算法值 − 基线值) / 基线值 × 100%。
-正值表示改善，负值表示退化，不截断负值。基线值为 0 时百分比留空，保留绝对值。
-三个种子分别配对后求改善率均值 / 样本标准差；保留全部三次原始结果。
-改善率标准差的单位是百分点；各原始指标标准差与该指标使用相同单位。
-TTS 是主要效果指标，但其他指标也独立呈现，允许讨论效率、平顺性与计算开销之间的取舍。
+For lower-is-better metrics, improvement = (baseline - algorithm) / baseline x 100%. For throughput, improvement = (algorithm - baseline) / baseline x 100%. Positive values mean improvement; retain negative values. Leave percentage improvement undefined when baseline is zero, while retaining absolute metrics.
 
-## 有效性和公平性
+Calculate paired percentages per seed before taking their mean and sample standard deviation. The standard deviation of a percentage improvement is in percentage points. Do not compute latency improvement percentages against the nearly empty baseline callback.
 
-算法须已实现、2450 辆全部完成、无碰撞或传送，事故场景须确实发生停驶。否则标记原因，不产生配对改善率。
-种子、渗透率、场景、时长、步长、事故请求参数、需求 SHA256、公共框架 / 路网指纹、SUMO 版本必须相同才能配对。
-同一条件出现多份基线或算法结果时视为重复，须选择单次批测目录重新汇总，不能自动挑最好的一次。
-事故车辆由当时交通状态决定，须保留算法与基线的实际车辆 ID；实际触发时刻相差超过一步（0.1s）时仅展示绝对指标，标记 `accident_time_mismatch`，不作同条件改善结论。
-三个种子有任一缺失 / 无效时标记 `incomplete`，汇总均值留空，不能用部分有效种子代表完整结果。
-不要用失效 / 截断运行的低 TTS 作为算法优势。group2 的局部信息约束及禁止绕过接口的要求见 README。
+Top-level callback timing includes idle controller returns. The centralized controller's `controller_diagnostics.solve_latency_*` fields separately describe actual solve attempts, including failures. Distinguish these distributions.
 
-原始 HTML 见 `docs/course_assignment.html`；统一评测口径和对照结果应随学生报告提交。
+## Pair validity
+
+An algorithm must be implemented, all scheduled vehicles must clear, collisions and teleports must be zero, and a requested incident must actually occur. Invalid or truncated runs do not produce improvement claims.
+
+Seed, CAV penetration, scenario, duration, time step, requested incident settings, demand SHA256, shared framework/network fingerprint, and SUMO version must match. Source fingerprints distinguish algorithm revisions; they are not expected to match baseline source.
+
+Duplicate runs for the same condition are ambiguous. Select a single intended batch rather than automatically choosing the best result. The incident vehicle may depend on the evolving traffic state, so retain both vehicle IDs. If actual incident start times differ by more than one step (0.1 s), mark `accident_time_mismatch` and report absolute metrics without a matched-condition improvement claim.
+
+A missing or invalid seed makes the three-seed aggregate incomplete. Do not represent a partial aggregate as the complete benchmark.
+
+## Current evidence boundary
+
+The corrected centralized controller has one completed normal-condition pair: seed 42, 40% CAV. Its traffic metrics equal baseline. The post-fix incident batch is incomplete and the full post-fix matrix has not run to completion. Historical batches must remain identified by controller revision; they are not evidence of corrected-controller improvement.
