@@ -1,0 +1,19 @@
+{
+  "formal": false,
+  "controllers": [
+    "baseline",
+    "group1"
+  ],
+  "seeds": [
+    42
+  ],
+  "cases": [
+    {
+      "seed": 42,
+      "cav_penetration": 0.4,
+      "accident_enabled": false
+    }
+  ],
+  "expected_runs": 2,
+  "weighted_score": false
+}

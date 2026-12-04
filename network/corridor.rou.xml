@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<routes>
+  <vType id="HDV" accel="2.6" decel="4.5" emergencyDecel="9.0" length="5.0" minGap="2.0" maxSpeed="33.33" tau="1.2" actionStepLength="1.0" carFollowModel="IDM" laneChangeModel="LC2013" lcStrategic="1.0" lcCooperative="0.2" speedFactor="1.0" speedDev="0.08" color="200,200,200" />
+  <vType id="CAV" accel="3.0" decel="5.0" emergencyDecel="9.0" length="5.0" minGap="1.2" maxSpeed="33.33" tau="0.7" actionStepLength="0.1" carFollowModel="IDM" laneChangeModel="LC2013" lcStrategic="1.0" lcCooperative="1.0" speedFactor="1.0" speedDev="0.0" color="30,144,255" />
+  <vTypeDistribution id="mixed" vTypes="HDV CAV" probabilities="0.6 0.4" />
+  <route id="r_main" edges="main_sec1 main_merge1 main_sec2 main_merge2 main_sec3" />
+  <route id="r_ramp1" edges="ramp1_app ramp1_acc main_merge1 main_sec2 main_merge2 main_sec3" />
+  <route id="r_ramp2" edges="ramp2_app ramp2_acc main_merge2 main_sec3" />
+  <!--主线固定 3600 veh/h；匝道按低峰、单独高峰、共同高峰、恢复分段。-->
+  <flow id="flow_ramp1_0" begin="0" end="300" vehsPerHour="225" route="r_ramp1" type="mixed" departLane="0" departSpeed="max" />
+  <flow id="flow_ramp2_0" begin="0" end="300" vehsPerHour="100" route="r_ramp2" type="mixed" departLane="0" departSpeed="max" />
+  <flow id="flow_main" begin="0" end="1800" vehsPerHour="3600" route="r_main" type="mixed" departLane="best" departSpeed="max" />
+  <flow id="flow_ramp1_1" begin="300" end="600" vehsPerHour="1800" route="r_ramp1" type="mixed" departLane="0" departSpeed="max" />
+  <flow id="flow_ramp2_1" begin="300" end="600" vehsPerHour="100" route="r_ramp2" type="mixed" departLane="0" departSpeed="max" />
+  <flow id="flow_ramp1_2" begin="600" end="900" vehsPerHour="225" route="r_ramp1" type="mixed" departLane="0" departSpeed="max" />
+  <flow id="flow_ramp2_2" begin="600" end="900" vehsPerHour="1450" route="r_ramp2" type="mixed" departLane="0" departSpeed="max" />
+  <flow id="flow_ramp1_3" begin="900" end="1200" vehsPerHour="1800" route="r_ramp1" type="mixed" departLane="0" departSpeed="max" />
+  <flow id="flow_ramp2_3" begin="900" end="1200" vehsPerHour="1450" route="r_ramp2" type="mixed" departLane="0" departSpeed="max" />
+  <flow id="flow_ramp1_4" begin="1200" end="1800" vehsPerHour="225" route="r_ramp1" type="mixed" departLane="0" departSpeed="max" />
+  <flow id="flow_ramp2_4" begin="1200" end="1800" vehsPerHour="100" route="r_ramp2" type="mixed" departLane="0" departSpeed="max" />
+</routes>

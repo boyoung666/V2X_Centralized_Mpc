@@ -3,6 +3,7 @@ import argparse
 import csv
 import hashlib
 import importlib.metadata
+import inspect
 import json
 import math
 import subprocess
@@ -187,6 +188,13 @@ def run_simulation(controller, options=None):
                                         and (not options.accident or incident.vehicle is not None))
     summary["information_model"] = "local_nodes" if dispatcher is not None else "global_observation"
     summary["latency_scope"] = "sum_of_node_decisions_per_step" if dispatcher is not None else "controller_step"
+    # 算法指纹独立于公共场景指纹，便于区分修复前后的实验。
+    controller_source = inspect.getsourcefile(type(controller))
+    if controller_source and Path(controller_source).is_file():
+        summary["controller_sha256"] = hashlib.sha256(Path(controller_source).read_bytes()).hexdigest()
+    diagnostics = getattr(controller, "get_diagnostics", None)
+    if callable(diagnostics):
+        summary["controller_diagnostics"] = diagnostics()
     if dispatcher is not None:
         summary["distributed_interface"] = dispatcher.summary()
     (directory / "summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")

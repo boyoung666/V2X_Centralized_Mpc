@@ -52,7 +52,8 @@ class FrameworkTests(unittest.TestCase):
     def test_no_example_decisions_in_student_templates(self):
         observations = {"cav_states": {"car": {"x": 0, "y": 0, "speed": 10, "lane": "main_sec1_0"}},
                         "loop_data": {"loop_bottleneck1": {"occupancy": 100}}, "v2v_neighbors": {"car": []}}
-        for name in ("group1", "group3"):
+        # 第一组已实现算法，只有第三组仍是全局接口空模板。
+        for name in ("group3",):
             controller = CONTROLLERS[name]()
             for step in (1, 10, 100):
                 self.assertEqual(controller.step_control(step, observations),

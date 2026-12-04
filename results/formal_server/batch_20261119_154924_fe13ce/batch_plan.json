@@ -1,0 +1,106 @@
+{
+  "formal": true,
+  "controllers": [
+    "baseline",
+    "group1"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "cases": [
+    {
+      "seed": 42,
+      "cav_penetration": 0.2,
+      "accident_enabled": false
+    },
+    {
+      "seed": 42,
+      "cav_penetration": 0.2,
+      "accident_enabled": true
+    },
+    {
+      "seed": 42,
+      "cav_penetration": 0.4,
+      "accident_enabled": false
+    },
+    {
+      "seed": 42,
+      "cav_penetration": 0.4,
+      "accident_enabled": true
+    },
+    {
+      "seed": 42,
+      "cav_penetration": 0.6,
+      "accident_enabled": false
+    },
+    {
+      "seed": 42,
+      "cav_penetration": 0.6,
+      "accident_enabled": true
+    },
+    {
+      "seed": 43,
+      "cav_penetration": 0.2,
+      "accident_enabled": false
+    },
+    {
+      "seed": 43,
+      "cav_penetration": 0.2,
+      "accident_enabled": true
+    },
+    {
+      "seed": 43,
+      "cav_penetration": 0.4,
+      "accident_enabled": false
+    },
+    {
+      "seed": 43,
+      "cav_penetration": 0.4,
+      "accident_enabled": true
+    },
+    {
+      "seed": 43,
+      "cav_penetration": 0.6,
+      "accident_enabled": false
+    },
+    {
+      "seed": 43,
+      "cav_penetration": 0.6,
+      "accident_enabled": true
+    },
+    {
+      "seed": 44,
+      "cav_penetration": 0.2,
+      "accident_enabled": false
+    },
+    {
+      "seed": 44,
+      "cav_penetration": 0.2,
+      "accident_enabled": true
+    },
+    {
+      "seed": 44,
+      "cav_penetration": 0.4,
+      "accident_enabled": false
+    },
+    {
+      "seed": 44,
+      "cav_penetration": 0.4,
+      "accident_enabled": true
+    },
+    {
+      "seed": 44,
+      "cav_penetration": 0.6,
+      "accident_enabled": false
+    },
+    {
+      "seed": 44,
+      "cav_penetration": 0.6,
+      "accident_enabled": true
+    }
+  ],
+  "expected_runs": 36,
+  "weighted_score": false
+}

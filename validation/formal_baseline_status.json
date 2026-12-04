@@ -1,0 +1,22 @@
+{
+  "purpose": "baseline_traffic_integrity_validation",
+  "execution": "parallel_by_seed_for_validation_only",
+  "latency_excluded": true,
+  "official_algorithm_evaluation_requires_sequential_execution": true,
+  "weighted_score": false,
+  "cases": 18,
+  "valid_cases": 18,
+  "vehicles_per_case": 2450,
+  "collision_events": 0,
+  "teleport_events": 0,
+  "sumo_version": "SUMO 1.27.1",
+  "scenario_sha256": "6caae6896f098f694422f8e8a0ee678013c76dc75fc09ae1436306c3a3b19150",
+  "cleared_time_min_sec": 1874.7,
+  "cleared_time_max_sec": 2013.1,
+  "tts_min_veh_h": 61.56897222222246,
+  "tts_max_veh_h": 109.19949999999888,
+  "accident_actual_times_sec": [
+    600.0
+  ],
+  "paired_normal_accident_demand_hashes_match": true
+}

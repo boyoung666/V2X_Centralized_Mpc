@@ -15,8 +15,8 @@
 1. 预测模型：5 个主线元胞（S1/M1/S2/M2/S3）+ 2 条匝道队列的状态由框架
    实测（edge_data 密度 / ramp_data 队列），边界需求在线估计；
    CTM 需求-供给递推，dt=5 s（满足 CFL：最短元胞 150 m / 100 km/h ≈ 5.4 s），
-   预测时域 H=24 步 = 120 s。
-2. 滚动优化：枚举有限动作集（VSL 5 档 × 匝道绿灯 4 档 = 400 个候选），
+   预测时域 H=60 步 = 300 s。
+2. 滚动优化：枚举有限动作集（两处 VSL 各 3 档 × 两处绿灯各 5 档，最多 225 个候选），
    在时域上 rollout，取
        J = Σ_t [ 预测在网车辆时间 + 入口等待超额 ] + λ·‖Δu‖²
    最小的候选；代价口径与评测 TTS 一致（车辆·小时）。
@@ -31,6 +31,7 @@ import time
 from collections import deque
 
 from base_controller import BaseController
+from metrics import percentile
 
 
 class CentralizedController(BaseController):
@@ -97,7 +98,6 @@ class CentralizedController(BaseController):
     # max(名义下限, 0.93×估计容量)——估计随实测抬升，幻影自然消失。
     # 对应 gap 文献：Cao2021(容量跌落入MPC,假设已知) / Li&Savla2308
     # (在线参数自适应,非容量) / Wei2026(渗透率不确定性)——组合点即本实现。
-    TRIGGER_INFLOW = 5100.0      # 过载触发名义下限 (veh/h)，可用 G1_MPC_TRIGGER 调
     CAP_WINDOW = 600.0           # 容量估计滑动窗 (s)
     K_SAMPLE_MAX = 20.0          # 只用 k≤该值的观测估容量 (veh/km/lane)
     CEMA = 0.1                   # 流量样本 EMA 系数：平滑瞬态尖峰
@@ -179,6 +179,7 @@ class CentralizedController(BaseController):
         self.solve_count = 0
         self.solve_ms_total = 0.0
         self.solve_ms_max = 0.0
+        self.solve_latencies_ms = []  # 仅记录实际求解，排除非控制周期的空返回
         self.error_count = 0
 
         # 消融/调参开关（正式评测不设置，即为定稿配置）
@@ -242,8 +243,10 @@ class CentralizedController(BaseController):
             if not ids:
                 raise ValueError(f"MPC 元胞缺少路段：{edge}")
             self.lanes.append(len(ids))
-            self.length_km.append(sum(lanes[i]["length"] for i in ids) / 1000.0)
-            self.n_cell.append(len(ids) * self.length_km[-1])  # 车道·km
+            # 框架密度以所有车道长度之和归一化，不能再乘一次车道数。
+            lane_km = sum(lanes[i]["length"] for i in ids) / 1000.0
+            self.length_km.append(lane_km / len(ids))  # 元胞平均纵向长度 (km)
+            self.n_cell.append(lane_km)  # 车道·km；density * n_cell = 实际车辆数
             # 无 VSL 元胞的自由流速度 (m/s -> km/h)
             v_nominal = min(lanes[i]["default_speed"] for i in ids) * 3.6
             self.vfree_default.append(v_nominal)
@@ -591,6 +594,7 @@ class CentralizedController(BaseController):
             return actions
 
         started = time.perf_counter()
+        self.solve_count += 1
         try:
             self._solve_and_apply(observations, actions)
         except Exception as error:
@@ -600,22 +604,44 @@ class CentralizedController(BaseController):
             if self.error_count <= 5 or self.error_count % 100 == 0:
                 print(f"[{self.name}] 求解异常 ×{self.error_count}: {error!r}")
             return actions
-        elapsed = (time.perf_counter() - started) * 1000.0
-        self.solve_ms_total += elapsed
-        self.solve_ms_max = max(self.solve_ms_max, elapsed)
+        finally:
+            # 失败的求解也消耗时间，必须进入统计，不能只记录成功样本。
+            elapsed = (time.perf_counter() - started) * 1000.0
+            self.solve_latencies_ms.append(elapsed)
+            self.solve_ms_total += elapsed
+            self.solve_ms_max = max(self.solve_ms_max, elapsed)
         return actions
+
+    def get_diagnostics(self):
+        """补充实际求解统计；公共评测的每步调用耗时口径保持原样。"""
+        return {
+            "model_revision": "ctm_geometry_fix_20261129",
+            "cell_length_km": dict(zip(self.CELLS, self.length_km)),
+            "cell_lane_km": dict(zip(self.CELLS, self.n_cell)),
+            "control_period_sec": self.control_interval * self.simulation_step_length,
+            "prediction_horizon_sec": self.horizon * self.PREDICT_DT,
+            "max_action_candidates": len(self.VSL_LEVELS) ** 2 * len(self.GREEN_LEVELS) ** 2,
+            "solve_latency_scope": "actual_solve_attempts_including_failures",
+            "solve_attempts": self.solve_count,
+            "solve_failures": self.error_count,
+            "solve_latency_mean_ms": self.solve_ms_total / self.solve_count if self.solve_count else 0.0,
+            "solve_latency_p95_ms": percentile(self.solve_latencies_ms, 0.95),
+            "solve_latency_max_ms": self.solve_ms_max,
+            "parameter_overrides": {k: v for k, v in os.environ.items()
+                                    if k.startswith("G1_MPC_") or k == "G1_DISABLE"},
+        }
 
     def finalize(self):
         if self.solve_count:
             print(f"[{self.name}] MPC 求解 {self.solve_count} 次 | 单次均值 "
-                  f"{self.solve_ms_total / self.solve_count:.2f} ms | 最大 "
+                  f"{self.solve_ms_total / self.solve_count:.2f} ms | P95 "
+                  f"{percentile(self.solve_latencies_ms, 0.95):.2f} ms | 最大 "
                   f"{self.solve_ms_max:.2f} ms | 异常 {self.error_count} 次 "
                   f"| 跌落辨识 {self.dist_events} 次 "
                   f"δ=({self.drop_obs['main_merge1']:.2f},"
                   f"{self.drop_obs['main_merge2']:.2f})")
 
     def _solve_and_apply(self, observations, actions):
-        self.solve_count += 1
         edges = observations.get("edge_data") or {}
         now = float(observations.get("sim_time") or 0.0)
 

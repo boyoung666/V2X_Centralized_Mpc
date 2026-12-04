@@ -1,0 +1,164 @@
+Warning: Vehicle 'r_ramp1.00001' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=58.10.
+Warning: Vehicle 'r_ramp1.00034' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=379.60.
+Warning: Vehicle 'r_ramp1.00036' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=380.60.
+Warning: Vehicle 'r_ramp1.00034' performs emergency stop at the end of lane 'main_merge1_0' because there is no connection to the next edge (decel=0.00, offset=0.12), time=381.50.
+Warning: Vehicle 'r_ramp2.00010' performs emergency braking on lane 'main_merge2_0' with decel=9.00, wished=4.50, severity=1.00, time=414.10.
+Warning: Vehicle 'r_ramp2.00010' performs emergency stop at the end of lane 'main_merge2_0' because there is no connection to the next edge (decel=0.77, offset=0.05), time=415.70.
+Warning: Vehicle 'r_ramp1.00036' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=441.60.
+Warning: Vehicle 'r_ramp1.00036' performs emergency stop at the end of lane 'main_merge1_0' because there is no connection to the next edge (decel=-0.00, offset=0.14), time=443.50.
+Warning: Vehicle 'r_ramp2.00011' performs emergency braking on lane 'main_merge2_0' with decel=9.00, wished=4.50, severity=1.00, time=461.10.
+Warning: Vehicle 'r_ramp2.00011' performs emergency stop at the end of lane 'main_merge2_1' because there is no connection to the next edge (decel=-0.00, offset=0.15), time=463.00.
+Warning: Vehicle 'r_ramp1.00091' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=469.60.
+Warning: Vehicle 'r_ramp1.00049' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=484.60.
+Warning: Vehicle 'r_ramp1.00049' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=486.60.
+Warning: Vehicle 'r_ramp1.00101' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=487.60.
+Warning: Vehicle 'r_ramp1.00049' performs emergency stop at the end of lane 'main_merge1_0' because there is no connection to the next edge (decel=0.77, offset=0.05), time=488.20.
+Warning: Vehicle 'r_ramp1.00106' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=499.60.
+Warning: Vehicle 'r_ramp1.00107' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=500.60.
+Warning: Vehicle 'r_ramp1.00101' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=504.60.
+Warning: Vehicle 'r_ramp1.00102' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=505.60.
+Warning: Vehicle 'r_ramp1.00115' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=515.60.
+Warning: Vehicle 'r_ramp1.00113' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=518.60.
+Warning: Vehicle 'r_ramp1.00114' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=519.60.
+Warning: Vehicle 'r_ramp1.00115' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=520.60.
+Warning: Vehicle 'r_ramp1.00100' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=536.60.
+Warning: Vehicle 'r_ramp1.00121' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=539.60.
+Warning: Vehicle 'r_ramp1.00106' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=548.60.
+Warning: Vehicle 'r_ramp1.00131' performs emergency braking on lane 'ramp1_acc_0' with decel=9.00, wished=4.50, severity=1.00, time=551.60.
+Warning: Vehicle 'r_ramp2.00015' performs emergency braking on lane 'main_merge2_0' with decel=9.00, wished=4.50, severity=1.00, time=578.10.
+Warning: Vehicle 'r_ramp2.00015' performs emergency braking on lane 'main_merge2_0' with decel=9.00, wished=4.50, severity=1.00, time=580.10.
+Warning: Vehicle 'r_ramp1.00066' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=581.60.
+Warning: Vehicle 'r_ramp2.00015' performs emergency stop at the end of lane 'main_merge2_0' because there is no connection to the next edge (decel=0.77, offset=0.07), time=581.70.
+Warning: Vehicle 'r_ramp1.00066' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=583.60.
+Warning: Vehicle 'r_ramp1.00066' performs emergency stop at the end of lane 'main_merge1_0' because there is no connection to the next edge (decel=0.77, offset=0.06), time=585.20.
+Warning: Vehicle 'r_ramp1.00149' performs emergency braking on lane 'ramp1_acc_0' with decel=9.00, wished=4.50, severity=1.00, time=592.60.
+Warning: Vehicle 'r_ramp1.00122' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=603.60.
+Warning: Vehicle 'r_ramp1.00126' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=604.60.
+Warning: Vehicle 'r_ramp1.00147' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=615.60.
+Warning: Vehicle 'r_ramp2.00016' performs emergency braking on lane 'main_merge2_0' with decel=9.00, wished=4.50, severity=1.00, time=621.10.
+Warning: Vehicle 'r_ramp1.00155' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=626.60.
+Warning: Vehicle 'r_ramp1.00156' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=627.60.
+Warning: Vehicle 'r_ramp1.00068' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=628.60.
+Warning: Vehicle 'r_ramp1.00068' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=630.60.
+Warning: Vehicle 'r_ramp1.00068' performs emergency stop at the end of lane 'main_merge1_0' because there is no connection to the next edge (decel=0.78, offset=0.05), time=632.20.
+Warning: Vehicle 'r_ramp2.00020' performs emergency braking on lane 'main_merge2_0' with decel=9.00, wished=4.50, severity=1.00, time=659.40.
+Warning: Vehicle 'r_ramp2.00020' performs emergency braking on lane 'main_merge2_0' with decel=9.00, wished=4.50, severity=1.00, time=661.40.
+Warning: Vehicle 'r_ramp2.00020' performs emergency stop at the end of lane 'main_merge2_0' because there is no connection to the next edge (decel=-9.54, offset=0.08), time=661.50.
+Warning: Vehicle 'r_ramp1.00171' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=662.10.
+Warning: Vehicle 'r_ramp1.00087' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=678.60.
+Warning: Vehicle 'r_ramp1.00087' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=680.60.
+Warning: Vehicle 'r_ramp1.00087' performs emergency stop at the end of lane 'main_merge1_0' because there is no connection to the next edge (decel=0.77, offset=0.06), time=682.20.
+Warning: Vehicle 'r_ramp2.00021' performs emergency braking on lane 'main_merge2_0' with decel=9.00, wished=4.50, severity=1.00, time=693.90.
+Warning: Vehicle 'r_ramp2.00021' performs emergency stop at the end of lane 'main_merge2_0' because there is no connection to the next edge (decel=0.26, offset=0.14), time=697.70.
+Warning: Vehicle 'r_ramp1.00167' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=703.60.
+Warning: Vehicle 'r_ramp1.00102' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=740.60.
+Warning: Vehicle 'r_ramp1.00102' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=742.60.
+Warning: Vehicle 'r_ramp1.00102' performs emergency stop at the end of lane 'main_merge1_0' because there is no connection to the next edge (decel=0.78, offset=0.06), time=744.20.
+Warning: Vehicle 'r_ramp1.00115' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=789.60.
+Warning: Vehicle 'r_ramp1.00115' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=791.60.
+Warning: Vehicle 'r_ramp1.00115' performs emergency stop at the end of lane 'main_merge1_0' because there is no connection to the next edge (decel=0.74, offset=0.13), time=793.20.
+Warning: Vehicle 'r_ramp1.00151' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=805.60.
+Warning: Vehicle 'r_ramp1.00151' performs emergency stop at the end of lane 'main_merge1_0' because there is no connection to the next edge (decel=2.06, offset=0.02), time=806.70.
+Warning: Vehicle 'r_ramp2.00071' performs emergency braking on lane 'main_merge2_0' with decel=9.00, wished=4.50, severity=1.00, time=808.00.
+Warning: Vehicle 'r_ramp1.00158' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=817.60.
+Warning: Vehicle 'r_ramp1.00158' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=819.60.
+Warning: Vehicle 'r_ramp1.00158' performs emergency stop at the end of lane 'main_merge1_0' because there is no connection to the next edge (decel=0.78, offset=0.06), time=821.20.
+Warning: Vehicle 'r_ramp1.00189' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=942.10.
+Warning: Vehicle 'r_ramp1.00189' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=944.10.
+Warning: Vehicle 'r_ramp1.00189' performs emergency stop at the end of lane 'main_merge1_0' because there is no connection to the next edge (decel=-10.70, offset=0.19), time=944.10.
+Warning: Vehicle 'r_ramp2.00102' performs emergency braking on lane 'main_merge2_0' with decel=9.00, wished=4.50, severity=1.00, time=1007.00.
+Warning: Vehicle 'r_ramp1.00228' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=1008.10.
+Warning: Vehicle 'r_ramp1.00229' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=1009.10.
+Warning: Vehicle 'r_ramp1.00230' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=1010.10.
+Warning: Vehicle 'r_ramp1.00232' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=1043.10.
+Warning: Vehicle 'r_ramp1.00234' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=1044.10.
+Warning: Vehicle 'r_ramp2.00034' performs emergency braking on lane 'main_merge2_0' with decel=9.00, wished=4.50, severity=1.00, time=1053.20.
+Warning: Vehicle 'r_ramp2.00034' performs emergency braking on lane 'main_merge2_0' with decel=9.00, wished=4.50, severity=1.00, time=1055.20.
+Warning: Vehicle 'r_ramp2.00034' performs emergency stop at the end of lane 'main_merge2_0' because there is no connection to the next edge (decel=-10.70, offset=0.17), time=1055.20.
+Warning: Vehicle 'r_ramp1.00193' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=1064.10.
+Warning: Vehicle 'r_ramp1.00193' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=1066.10.
+Warning: Vehicle 'r_ramp1.00193' performs emergency stop at the end of lane 'main_merge1_0' because there is no connection to the next edge (decel=0.77, offset=0.05), time=1067.70.
+Warning: Vehicle 'r_ramp2.00045' performs emergency braking on lane 'main_merge2_0' with decel=9.00, wished=4.50, severity=1.00, time=1079.50.
+Warning: Vehicle 'r_ramp2.00045' performs emergency stop at the end of lane 'main_merge2_0' because there is no connection to the next edge (decel=1.69, offset=0.05), time=1080.70.
+Warning: Vehicle 'r_ramp1.00195' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=1086.10.
+Warning: Vehicle 'r_ramp1.00195' performs emergency stop at the end of lane 'main_merge1_0' because there is no connection to the next edge (decel=-0.00, offset=0.13), time=1088.00.
+Warning: Vehicle 'r_ramp1.00267' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=1118.10.
+Warning: Vehicle 'r_ramp1.00268' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=1119.10.
+Warning: Vehicle 'r_ramp1.00243' performs emergency braking on lane 'main_sec2_0' with decel=9.00, wished=4.50, severity=1.00, time=1151.10.
+Warning: Vehicle 'r_ramp1.00247' performs emergency braking on lane 'main_sec2_0' with decel=9.00, wished=4.50, severity=1.00, time=1152.10.
+Warning: Vehicle 'r_ramp1.00253' performs emergency braking on lane 'main_sec2_0' with decel=9.00, wished=4.50, severity=1.00, time=1153.10.
+Warning: Vehicle 'r_ramp1.00262' performs emergency braking on lane 'main_sec2_0' with decel=9.00, wished=4.50, severity=1.00, time=1157.10.
+Warning: Vehicle 'r_ramp1.00229' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=1170.10.
+Warning: Vehicle 'r_ramp1.00229' performs emergency stop at the end of lane 'main_merge1_0' because there is no connection to the next edge (decel=-0.00, offset=0.13), time=1172.00.
+Warning: Vehicle 'r_main.01110' performs emergency braking on lane 'main_sec2_0' with decel=9.00, wished=4.50, severity=1.00, time=1177.10.
+Warning: Vehicle 'r_main.01119' performs emergency braking on lane 'main_sec2_0' with decel=9.00, wished=4.50, severity=1.00, time=1178.10.
+Warning: Vehicle 'r_main.01122' performs emergency braking on lane 'main_sec2_0' with decel=9.00, wished=4.50, severity=1.00, time=1179.10.
+Warning: Vehicle 'r_main.01119' performs emergency braking on lane 'main_sec2_0' with decel=9.00, wished=4.50, severity=1.00, time=1187.10.
+Warning: Vehicle 'r_main.01122' performs emergency braking on lane 'main_sec2_0' with decel=9.00, wished=4.50, severity=1.00, time=1188.10.
+Warning: Vehicle 'r_ramp1.00195' performs emergency braking on lane 'main_sec2_0' with decel=9.00, wished=4.50, severity=1.00, time=1189.10.
+Warning: Vehicle 'r_ramp1.00245' performs emergency braking on lane 'main_sec2_0' with decel=9.00, wished=4.50, severity=1.00, time=1190.10.
+Warning: Vehicle 'r_ramp1.00256' performs emergency braking on lane 'main_sec2_0' with decel=9.00, wished=4.50, severity=1.00, time=1191.10.
+Warning: Vehicle 'r_ramp1.00308' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=1209.20.
+Warning: Vehicle 'r_ramp1.00309' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=1210.20.
+Warning: Vehicle 'r_ramp1.00310' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=1211.40.
+Warning: Vehicle 'r_ramp1.00239' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=1213.10.
+Warning: Vehicle 'r_ramp1.00239' performs emergency stop at the end of lane 'main_merge1_0' because there is no connection to the next edge (decel=-0.00, offset=0.14), time=1215.00.
+Warning: Vehicle 'r_ramp1.00327' performs emergency braking on lane 'ramp1_app_0' with decel=9.00, wished=4.50, severity=1.00, time=1236.20.
+Warning: Vehicle 'r_ramp2.00145' performs emergency braking on lane 'main_merge2_0' with decel=9.00, wished=4.50, severity=1.00, time=1245.80.
+Warning: Vehicle 'r_ramp1.00327' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=1260.20.
+Warning: Vehicle 'r_ramp1.00340' performs emergency braking on lane 'ramp1_app_0' with decel=9.00, wished=4.50, severity=1.00, time=1284.50.
+Warning: Vehicle 'r_ramp2.00093' performs emergency braking on lane 'main_merge2_0' with decel=9.00, wished=4.50, severity=1.00, time=1287.70.
+Warning: Vehicle 'r_ramp2.00093' performs emergency stop at the end of lane 'main_merge2_0' because there is no connection to the next edge (decel=1.48, offset=0.04), time=1289.00.
+Warning: Vehicle 'r_ramp1.00336' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=1293.00.
+Warning: Vehicle 'r_ramp1.00340' performs emergency braking on lane 'ramp1_acc_0' with decel=9.00, wished=4.50, severity=1.00, time=1298.50.
+Warning: Vehicle 'r_ramp1.00259' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=1410.10.
+Warning: Vehicle 'r_ramp1.00259' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=1412.10.
+Warning: Vehicle 'r_ramp1.00259' performs emergency stop at the end of lane 'main_merge1_0' because there is no connection to the next edge (decel=0.78, offset=0.06), time=1413.70.
+Warning: Vehicle 'r_main.01362' performs emergency braking on lane 'main_sec2_0' with decel=9.00, wished=4.50, severity=1.00, time=1432.10.
+Warning: Vehicle 'r_ramp1.00292' performs emergency braking on lane 'main_sec2_0' with decel=9.00, wished=4.50, severity=1.00, time=1433.10.
+Warning: Vehicle 'r_ramp1.00314' performs emergency braking on lane 'main_sec2_0' with decel=9.00, wished=4.50, severity=1.00, time=1434.10.
+Warning: Vehicle 'r_ramp1.00326' performs emergency braking on lane 'main_sec2_0' with decel=9.00, wished=4.50, severity=1.00, time=1435.20.
+Warning: Vehicle 'r_ramp1.00332' performs emergency braking on lane 'main_sec2_0' with decel=9.00, wished=4.50, severity=1.00, time=1436.30.
+Warning: Vehicle 'r_ramp1.00321' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=1478.40.
+Warning: Vehicle 'r_ramp1.00321' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=1480.40.
+Warning: Vehicle 'r_ramp1.00321' performs emergency stop at the end of lane 'main_merge1_0' because there is no connection to the next edge (decel=-9.80, offset=0.08), time=1480.50.
+Warning: Vehicle 'r_ramp1.00327' performs emergency braking on lane 'main_sec2_0' with decel=9.00, wished=4.50, severity=1.00, time=1490.20.
+Warning: Vehicle 'r_ramp1.00350' performs emergency braking on lane 'main_sec2_0' with decel=9.00, wished=4.50, severity=1.00, time=1491.10.
+Warning: Vehicle 'r_main.01410' performs emergency braking on lane 'main_merge2_1' with decel=9.00, wished=4.50, severity=1.00, time=1492.10.
+Warning: Vehicle 'r_main.01422' performs emergency braking on lane 'main_sec2_0' with decel=9.00, wished=4.50, severity=1.00, time=1492.10.
+Warning: Vehicle 'r_main.01425' performs emergency braking on lane 'main_sec2_0' with decel=9.00, wished=4.50, severity=1.00, time=1493.10.
+Warning: Vehicle 'r_ramp1.00308' performs emergency braking on lane 'main_sec2_0' with decel=9.00, wished=4.50, severity=1.00, time=1493.20.
+Warning: Vehicle 'r_main.01431' performs emergency braking on lane 'main_sec2_0' with decel=9.00, wished=4.50, severity=1.00, time=1494.10.
+Warning: Vehicle 'r_ramp1.00327' performs emergency braking on lane 'main_sec2_0' with decel=9.00, wished=4.50, severity=1.00, time=1494.20.
+Warning: Vehicle 'r_main.01422' performs emergency braking on lane 'main_sec2_0' with decel=9.00, wished=4.50, severity=1.00, time=1496.10.
+Warning: Vehicle 'r_main.01425' performs emergency braking on lane 'main_sec2_0' with decel=9.00, wished=4.50, severity=1.00, time=1497.10.
+Warning: Vehicle 'r_ramp1.00308' performs emergency braking on lane 'main_merge2_1' with decel=9.00, wished=4.50, severity=1.00, time=1497.20.
+Warning: Vehicle 'r_main.01431' performs emergency braking on lane 'main_sec2_0' with decel=9.00, wished=4.50, severity=1.00, time=1498.10.
+Warning: Vehicle 'r_ramp1.00327' performs emergency braking on lane 'main_sec2_0' with decel=9.00, wished=4.50, severity=1.00, time=1498.20.
+Warning: Vehicle 'r_ramp1.00350' performs emergency braking on lane 'main_sec2_0' with decel=9.00, wished=4.50, severity=1.00, time=1499.10.
+Warning: Vehicle 'r_main.01422' performs emergency braking on lane 'main_sec2_0' with decel=9.00, wished=4.50, severity=1.00, time=1500.10.
+Warning: Vehicle 'r_main.01425' performs emergency braking on lane 'main_sec2_0' with decel=9.00, wished=4.50, severity=1.00, time=1501.10.
+Warning: Vehicle 'r_main.01431' performs emergency braking on lane 'main_sec2_0' with decel=9.00, wished=4.50, severity=1.00, time=1502.10.
+Warning: Vehicle 'r_ramp1.00355' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=1509.10.
+Warning: Vehicle 'r_ramp1.00355' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=1511.10.
+Warning: Vehicle 'r_ramp1.00355' performs emergency stop at the end of lane 'main_merge1_0' because there is no connection to the next edge (decel=0.52, offset=0.04), time=1512.80.
+Warning: Vehicle 'r_ramp1.00358' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=1572.10.
+Warning: Vehicle 'r_ramp1.00358' performs emergency stop at the end of lane 'main_merge1_0' because there is no connection to the next edge (decel=1.56, offset=0.05), time=1573.40.
+Warning: Vehicle 'r_ramp2.00223' performs emergency braking on lane 'ramp2_acc_0' with decel=9.00, wished=4.50, severity=1.00, time=1604.60.
+Warning: Vehicle 'r_ramp2.00224' performs emergency braking on lane 'ramp2_app_0' with decel=9.00, wished=4.50, severity=1.00, time=1605.50.
+Warning: Vehicle 'r_ramp2.00159' performs emergency braking on lane 'main_merge2_0' with decel=9.00, wished=4.50, severity=1.00, time=1625.10.
+Warning: Vehicle 'r_ramp2.00159' performs emergency braking on lane 'main_merge2_0' with decel=9.00, wished=4.50, severity=1.00, time=1628.10.
+Warning: Vehicle 'r_ramp2.00159' performs emergency stop at the end of lane 'main_merge2_0' because there is no connection to the next edge (decel=-10.67, offset=0.15), time=1628.10.
+Warning: Vehicle 'r_ramp2.00223' performs emergency braking on lane 'main_merge2_0' with decel=9.00, wished=4.50, severity=1.00, time=1679.60.
+Warning: Vehicle 'r_ramp2.00171' performs emergency braking on lane 'main_merge2_0' with decel=9.00, wished=4.50, severity=1.00, time=1685.70.
+Warning: Vehicle 'r_ramp2.00171' performs emergency stop at the end of lane 'main_merge2_0' because there is no connection to the next edge (decel=0.78, offset=0.04), time=1687.30.
+Warning: Vehicle 'r_ramp2.00254' performs emergency braking on lane 'main_merge2_0' with decel=9.00, wished=4.50, severity=1.00, time=1698.80.
+Warning: Vehicle 'r_ramp2.00269' performs emergency braking on lane ':ramp2_merge_0_0' with decel=9.00, wished=4.50, severity=1.00, time=1723.10.
+Warning: Vehicle 'r_ramp2.00270' performs emergency braking on lane 'ramp2_acc_0' with decel=9.00, wished=4.50, severity=1.00, time=1724.10.
+Warning: Vehicle 'r_ramp2.00188' performs emergency braking on lane 'main_merge2_0' with decel=9.00, wished=4.50, severity=1.00, time=1739.00.
+Warning: Vehicle 'r_ramp2.00188' performs emergency braking on lane 'main_merge2_0' with decel=9.00, wished=4.50, severity=1.00, time=1741.00.
+Warning: Vehicle 'r_ramp2.00188' performs emergency stop at the end of lane 'main_merge2_0' because there is no connection to the next edge (decel=-10.70, offset=0.17), time=1741.00.
+Warning: Vehicle 'r_ramp1.00369' performs emergency braking on lane 'main_merge1_0' with decel=9.00, wished=4.50, severity=1.00, time=1747.10.
+Warning: Vehicle 'r_ramp1.00369' performs emergency stop at the end of lane 'main_merge1_0' because there is no connection to the next edge (decel=1.56, offset=0.09), time=1748.40.
+Warning: Vehicle 'r_ramp2.00195' performs emergency braking on lane 'main_merge2_0' with decel=9.00, wished=4.50, severity=1.00, time=1820.20.
+Warning: Vehicle 'r_ramp2.00195' performs emergency stop at the end of lane 'main_merge2_0' because there is no connection to the next edge (decel=1.82, offset=0.00), time=1821.40.

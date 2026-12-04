@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edges xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <!-- 主线段：3车道，限速 27.78 m/s (100 km/h) -->
+    <edge id="main_sec1" from="main_start" to="ramp1_merge" priority="3" numLanes="3" speed="27.78" />
+    <edge id="main_merge1" from="ramp1_merge" to="ramp1_end" priority="3" numLanes="4" speed="27.78" />
+    <edge id="main_sec2" from="ramp1_end" to="ramp2_merge" priority="3" numLanes="3" speed="27.78" />
+    <edge id="main_merge2" from="ramp2_merge" to="ramp2_end" priority="3" numLanes="4" speed="27.78" />
+    <edge id="main_sec3" from="ramp2_end" to="main_end" priority="3" numLanes="3" speed="27.78" />
+
+    <!-- 匝道段：单车道，限速 16.67 m/s (60 km/h) -->
+    <edge id="ramp1_app" from="ramp1_in" to="ramp1_meter" priority="2" numLanes="1" speed="16.67" />
+    <edge id="ramp1_acc" from="ramp1_meter" to="ramp1_merge" priority="2" numLanes="1" speed="16.67" />
+
+    <edge id="ramp2_app" from="ramp2_in" to="ramp2_meter" priority="2" numLanes="1" speed="16.67" />
+    <edge id="ramp2_acc" from="ramp2_meter" to="ramp2_merge" priority="2" numLanes="1" speed="16.67" />
+</edges>

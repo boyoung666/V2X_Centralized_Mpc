@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.vscode/
+.venv/
+venv/
+tmp/
+server.local.json
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+network/detectors.xml

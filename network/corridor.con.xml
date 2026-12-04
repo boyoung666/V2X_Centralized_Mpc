@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<connections xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <!-- 匝道1汇入：匝道连入外侧第0车道，主线原3车道平移进入1,2,3车道 -->
+    <connection from="ramp1_acc" to="main_merge1" fromLane="0" toLane="0" />
+    <connection from="main_sec1" to="main_merge1" fromLane="0" toLane="1" />
+    <connection from="main_sec1" to="main_merge1" fromLane="1" toLane="2" />
+    <connection from="main_sec1" to="main_merge1" fromLane="2" toLane="3" />
+    
+    <!-- 匝道1加速车道结束：外侧第0车道强制并线，1,2,3车道继续向下游平移 -->
+    <connection from="main_merge1" to="main_sec2" fromLane="1" toLane="0" />
+    <connection from="main_merge1" to="main_sec2" fromLane="2" toLane="1" />
+    <connection from="main_merge1" to="main_sec2" fromLane="3" toLane="2" />
+
+    <!-- 匝道2汇入连接 -->
+    <connection from="ramp2_acc" to="main_merge2" fromLane="0" toLane="0" />
+    <connection from="main_sec2" to="main_merge2" fromLane="0" toLane="1" />
+    <connection from="main_sec2" to="main_merge2" fromLane="1" toLane="2" />
+    <connection from="main_sec2" to="main_merge2" fromLane="2" toLane="3" />
+
+    <!-- 匝道2加速车道结束 -->
+    <connection from="main_merge2" to="main_sec3" fromLane="1" toLane="0" />
+    <connection from="main_merge2" to="main_sec3" fromLane="2" toLane="1" />
+    <connection from="main_merge2" to="main_sec3" fromLane="3" toLane="2" />
+</connections>

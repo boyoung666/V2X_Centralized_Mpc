@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<additional>
+  <tlLogic id="ramp1_meter" type="static" programID="meter_default" offset="0">
+    <phase duration="100000" state="G" />
+  </tlLogic>
+  <tlLogic id="ramp2_meter" type="static" programID="meter_default" offset="0">
+    <phase duration="100000" state="G" />
+  </tlLogic>
+  <variableSpeedSign id="vsl_1" lanes="main_sec1_0 main_sec1_1 main_sec1_2">
+    <step time="0" speed="27.78" />
+  </variableSpeedSign>
+  <variableSpeedSign id="vsl_2" lanes="main_sec2_0 main_sec2_1 main_sec2_2">
+    <step time="0" speed="27.78" />
+  </variableSpeedSign>
+  <inductionLoop id="loop_upstream_0" lane="main_sec1_0" pos="200" period="10" file="/home/srtp2025_wang/leslie/v2x_control/results/formal/batch_20261119_064352_3468f0/Baseline_NoControl_seed43_p0.2_20261119_070018_d18666/detectors.xml" />
+  <inductionLoop id="loop_upstream" lane="main_sec1_1" pos="200" period="10" file="/home/srtp2025_wang/leslie/v2x_control/results/formal/batch_20261119_064352_3468f0/Baseline_NoControl_seed43_p0.2_20261119_070018_d18666/detectors.xml" />
+  <inductionLoop id="loop_upstream_2" lane="main_sec1_2" pos="200" period="10" file="/home/srtp2025_wang/leslie/v2x_control/results/formal/batch_20261119_064352_3468f0/Baseline_NoControl_seed43_p0.2_20261119_070018_d18666/detectors.xml" />
+  <inductionLoop id="loop_bottleneck1" lane="main_merge1_1" pos="130" period="10" file="/home/srtp2025_wang/leslie/v2x_control/results/formal/batch_20261119_064352_3468f0/Baseline_NoControl_seed43_p0.2_20261119_070018_d18666/detectors.xml" />
+  <inductionLoop id="loop_bottleneck1_2" lane="main_merge1_2" pos="130" period="10" file="/home/srtp2025_wang/leslie/v2x_control/results/formal/batch_20261119_064352_3468f0/Baseline_NoControl_seed43_p0.2_20261119_070018_d18666/detectors.xml" />
+  <inductionLoop id="loop_bottleneck1_3" lane="main_merge1_3" pos="130" period="10" file="/home/srtp2025_wang/leslie/v2x_control/results/formal/batch_20261119_064352_3468f0/Baseline_NoControl_seed43_p0.2_20261119_070018_d18666/detectors.xml" />
+  <inductionLoop id="loop_bottleneck2" lane="main_merge2_1" pos="130" period="10" file="/home/srtp2025_wang/leslie/v2x_control/results/formal/batch_20261119_064352_3468f0/Baseline_NoControl_seed43_p0.2_20261119_070018_d18666/detectors.xml" />
+  <inductionLoop id="loop_bottleneck2_2" lane="main_merge2_2" pos="130" period="10" file="/home/srtp2025_wang/leslie/v2x_control/results/formal/batch_20261119_064352_3468f0/Baseline_NoControl_seed43_p0.2_20261119_070018_d18666/detectors.xml" />
+  <inductionLoop id="loop_bottleneck2_3" lane="main_merge2_3" pos="130" period="10" file="/home/srtp2025_wang/leslie/v2x_control/results/formal/batch_20261119_064352_3468f0/Baseline_NoControl_seed43_p0.2_20261119_070018_d18666/detectors.xml" />
+</additional>

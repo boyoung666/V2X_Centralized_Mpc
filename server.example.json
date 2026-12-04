@@ -1,0 +1,6 @@
+{
+  "host": "your-server-host",
+  "port": 22,
+  "user": "your-username",
+  "password": ""
+}

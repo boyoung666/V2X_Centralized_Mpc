@@ -1,0 +1,17 @@
+{
+  "expected_seeds": [
+    42,
+    43,
+    44
+  ],
+  "baseline_runs": 18,
+  "algorithm_runs": 18,
+  "valid_pairs": 18,
+  "complete_groups": 6,
+  "status_counts": {
+    "valid": 18
+  },
+  "missing_runs": [],
+  "formal": true,
+  "weighted_score": false
+}

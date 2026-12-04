@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-09-28T11:03:15.950028+08:00 by Eclipse SUMO netconvert v1_27_1+0788-b04dbbe6fbc
+<netconvertConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
+
+    <input>
+        <node-files value="corridor.nod.xml"/>
+        <edge-files value="corridor.edg.xml"/>
+        <connection-files value="corridor.con.xml"/>
+    </input>
+
+    <output>
+        <output-file value="corridor.net.xml"/>
+    </output>
+
+</netconvertConfiguration>
+-->
+
+<net version="1.20" junctionCornerDetail="5" limitTurnSpeed="5.50" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd">
+
+    <location netOffset="0.00,150.00" convBoundary="0.00,0.00,2000.00,150.00" origBoundary="0.00,-150.00,2000.00,0.00" projParameter="!"/>
+
+    <edge id=":ramp1_end_0" function="internal">
+        <lane id=":ramp1_end_0_0" index="0" speed="27.78" length="8.00" shape="946.00,142.00 954.00,142.00"/>
+        <lane id=":ramp1_end_0_1" index="1" speed="27.78" length="8.00" shape="946.00,145.20 954.00,145.20"/>
+        <lane id=":ramp1_end_0_2" index="2" speed="27.78" length="8.00" shape="946.00,148.40 954.00,148.40"/>
+    </edge>
+    <edge id=":ramp1_merge_0" function="internal">
+        <lane id=":ramp1_merge_0_0" index="0" speed="22.23" length="3.46" shape="766.57,138.30 767.56,138.59 768.24,138.74 768.95,138.79 769.97,138.80"/>
+    </edge>
+    <edge id=":ramp1_merge_1" function="internal">
+        <lane id=":ramp1_merge_1_0" index="0" speed="27.78" length="3.47" shape="766.50,142.00 769.97,142.00"/>
+        <lane id=":ramp1_merge_1_1" index="1" speed="27.78" length="3.47" shape="766.50,145.20 769.97,145.20"/>
+        <lane id=":ramp1_merge_1_2" index="2" speed="27.78" length="3.47" shape="766.50,148.40 769.97,148.40"/>
+    </edge>
+    <edge id=":ramp1_meter_0" function="internal">
+        <lane id=":ramp1_meter_0_0" index="0" speed="16.67" length="0.33" shape="750.47,133.44 750.56,133.48 750.62,133.51 750.68,133.53 750.77,133.56"/>
+    </edge>
+    <edge id=":ramp2_end_0" function="internal">
+        <lane id=":ramp2_end_0_0" index="0" speed="27.78" length="8.00" shape="1546.00,142.00 1554.00,142.00"/>
+        <lane id=":ramp2_end_0_1" index="1" speed="27.78" length="8.00" shape="1546.00,145.20 1554.00,145.20"/>
+        <lane id=":ramp2_end_0_2" index="2" speed="27.78" length="8.00" shape="1546.00,148.40 1554.00,148.40"/>
+    </edge>
+    <edge id=":ramp2_merge_0" function="internal">
+        <lane id=":ramp2_merge_0_0" index="0" speed="22.23" length="3.46" shape="1366.57,138.30 1367.56,138.59 1368.24,138.74 1368.95,138.79 1369.97,138.80"/>
+    </edge>
+    <edge id=":ramp2_merge_1" function="internal">
+        <lane id=":ramp2_merge_1_0" index="0" speed="27.78" length="3.47" shape="1366.50,142.00 1369.97,142.00"/>
+        <lane id=":ramp2_merge_1_1" index="1" speed="27.78" length="3.47" shape="1366.50,145.20 1369.97,145.20"/>
+        <lane id=":ramp2_merge_1_2" index="2" speed="27.78" length="3.47" shape="1366.50,148.40 1369.97,148.40"/>
+    </edge>
+    <edge id=":ramp2_meter_0" function="internal">
+        <lane id=":ramp2_meter_0_0" index="0" speed="16.67" length="0.33" shape="1350.47,133.44 1350.56,133.48 1350.62,133.51 1350.68,133.53 1350.77,133.56"/>
+    </edge>
+
+    <edge id="main_merge1" from="ramp1_merge" to="ramp1_end" priority="3">
+        <lane id="main_merge1_0" index="0" speed="27.78" length="176.03" acceleration="1" shape="769.97,138.80 946.00,138.80"/>
+        <lane id="main_merge1_1" index="1" speed="27.78" length="176.03" shape="769.97,142.00 946.00,142.00"/>
+        <lane id="main_merge1_2" index="2" speed="27.78" length="176.03" shape="769.97,145.20 946.00,145.20"/>
+        <lane id="main_merge1_3" index="3" speed="27.78" length="176.03" shape="769.97,148.40 946.00,148.40"/>
+    </edge>
+    <edge id="main_merge2" from="ramp2_merge" to="ramp2_end" priority="3">
+        <lane id="main_merge2_0" index="0" speed="27.78" length="176.03" acceleration="1" shape="1369.97,138.80 1546.00,138.80"/>
+        <lane id="main_merge2_1" index="1" speed="27.78" length="176.03" shape="1369.97,142.00 1546.00,142.00"/>
+        <lane id="main_merge2_2" index="2" speed="27.78" length="176.03" shape="1369.97,145.20 1546.00,145.20"/>
+        <lane id="main_merge2_3" index="3" speed="27.78" length="176.03" shape="1369.97,148.40 1546.00,148.40"/>
+    </edge>
+    <edge id="main_sec1" from="main_start" to="ramp1_merge" priority="3">
+        <lane id="main_sec1_0" index="0" speed="27.78" length="766.50" shape="0.00,142.00 766.50,142.00"/>
+        <lane id="main_sec1_1" index="1" speed="27.78" length="766.50" shape="0.00,145.20 766.50,145.20"/>
+        <lane id="main_sec1_2" index="2" speed="27.78" length="766.50" shape="0.00,148.40 766.50,148.40"/>
+    </edge>
+    <edge id="main_sec2" from="ramp1_end" to="ramp2_merge" priority="3">
+        <lane id="main_sec2_0" index="0" speed="27.78" length="412.50" shape="954.00,142.00 1366.50,142.00"/>
+        <lane id="main_sec2_1" index="1" speed="27.78" length="412.50" shape="954.00,145.20 1366.50,145.20"/>
+        <lane id="main_sec2_2" index="2" speed="27.78" length="412.50" shape="954.00,148.40 1366.50,148.40"/>
+    </edge>
+    <edge id="main_sec3" from="ramp2_end" to="main_end" priority="3">
+        <lane id="main_sec3_0" index="0" speed="27.78" length="446.00" shape="1554.00,142.00 2000.00,142.00"/>
+        <lane id="main_sec3_1" index="1" speed="27.78" length="446.00" shape="1554.00,145.20 2000.00,145.20"/>
+        <lane id="main_sec3_2" index="2" speed="27.78" length="446.00" shape="1554.00,148.40 2000.00,148.40"/>
+    </edge>
+    <edge id="ramp1_acc" from="ramp1_meter" to="ramp1_merge" priority="2">
+        <lane id="ramp1_acc_0" index="0" speed="16.67" length="16.50" shape="750.77,133.56 766.57,138.30"/>
+    </edge>
+    <edge id="ramp1_app" from="ramp1_in" to="ramp1_meter" priority="2">
+        <lane id="ramp1_app_0" index="0" speed="16.67" length="283.79" shape="500.76,-1.41 750.47,133.44"/>
+    </edge>
+    <edge id="ramp2_acc" from="ramp2_meter" to="ramp2_merge" priority="2">
+        <lane id="ramp2_acc_0" index="0" speed="16.67" length="16.50" shape="1350.77,133.56 1366.57,138.30"/>
+    </edge>
+    <edge id="ramp2_app" from="ramp2_in" to="ramp2_meter" priority="2">
+        <lane id="ramp2_app_0" index="0" speed="16.67" length="283.79" shape="1100.76,-1.41 1350.47,133.44"/>
+    </edge>
+
+    <tlLogic id="ramp1_meter" type="static" programID="0" offset="0">
+        <phase duration="81" state="G"/>
+        <phase duration="4"  state="y"/>
+        <phase duration="5"  state="r"/>
+    </tlLogic>
+    <tlLogic id="ramp2_meter" type="static" programID="0" offset="0">
+        <phase duration="81" state="G"/>
+        <phase duration="4"  state="y"/>
+        <phase duration="5"  state="r"/>
+    </tlLogic>
+
+    <junction id="main_end" type="dead_end" x="2000.00" y="150.00" incLanes="main_sec3_0 main_sec3_1 main_sec3_2" intLanes="" shape="2000.00,140.40 2000.00,150.00"/>
+    <junction id="main_start" type="dead_end" x="0.00" y="150.00" incLanes="" intLanes="" shape="0.00,150.00 0.00,140.40"/>
+    <junction id="ramp1_end" type="priority" x="950.00" y="150.00" incLanes="main_merge1_0 main_merge1_1 main_merge1_2 main_merge1_3" intLanes=":ramp1_end_0_0 :ramp1_end_0_1 :ramp1_end_0_2" shape="954.00,150.00 954.00,140.40 950.97,139.57 949.03,138.03 947.79,137.44 946.00,137.20 946.00,150.00">
+        <request index="0" response="000" foes="000" cont="0"/>
+        <request index="1" response="000" foes="000" cont="0"/>
+        <request index="2" response="000" foes="000" cont="0"/>
+    </junction>
+    <junction id="ramp1_in" type="dead_end" x="500.00" y="0.00" incLanes="" intLanes="" shape="500.00,-0.00 501.52,-2.82"/>
+    <junction id="ramp1_merge" type="priority" x="800.00" y="150.00" incLanes="ramp1_acc_0 main_sec1_0 main_sec1_1 main_sec1_2" intLanes=":ramp1_merge_0_0 :ramp1_merge_1_0 :ramp1_merge_1_1 :ramp1_merge_1_2" shape="769.97,150.00 769.97,137.20 768.86,137.18 768.48,137.14 768.10,137.07 767.64,136.95 767.03,136.77 766.11,139.83 766.50,140.40 766.50,150.00">
+        <request index="0" response="0000" foes="0000" cont="0"/>
+        <request index="1" response="0000" foes="0000" cont="0"/>
+        <request index="2" response="0000" foes="0000" cont="0"/>
+        <request index="3" response="0000" foes="0000" cont="0"/>
+    </junction>
+    <junction id="ramp1_meter" type="traffic_light" x="750.00" y="135.00" incLanes="ramp1_app_0" intLanes=":ramp1_meter_0_0" shape="750.31,135.09 751.23,132.03 749.71,134.84 749.93,134.96 750.00,134.99 750.08,135.02 750.18,135.05">
+        <request index="0" response="0" foes="0" cont="0"/>
+    </junction>
+    <junction id="ramp2_end" type="priority" x="1550.00" y="150.00" incLanes="main_merge2_0 main_merge2_1 main_merge2_2 main_merge2_3" intLanes=":ramp2_end_0_0 :ramp2_end_0_1 :ramp2_end_0_2" shape="1554.00,150.00 1554.00,140.40 1550.97,139.57 1549.03,138.03 1547.79,137.44 1546.00,137.20 1546.00,150.00">
+        <request index="0" response="000" foes="000" cont="0"/>
+        <request index="1" response="000" foes="000" cont="0"/>
+        <request index="2" response="000" foes="000" cont="0"/>
+    </junction>
+    <junction id="ramp2_in" type="dead_end" x="1100.00" y="0.00" incLanes="" intLanes="" shape="1100.00,-0.00 1101.52,-2.82"/>
+    <junction id="ramp2_merge" type="priority" x="1400.00" y="150.00" incLanes="ramp2_acc_0 main_sec2_0 main_sec2_1 main_sec2_2" intLanes=":ramp2_merge_0_0 :ramp2_merge_1_0 :ramp2_merge_1_1 :ramp2_merge_1_2" shape="1369.97,150.00 1369.97,137.20 1368.86,137.18 1368.48,137.14 1368.10,137.07 1367.64,136.95 1367.03,136.77 1366.11,139.83 1366.50,140.40 1366.50,150.00">
+        <request index="0" response="0000" foes="0000" cont="0"/>
+        <request index="1" response="0000" foes="0000" cont="0"/>
+        <request index="2" response="0000" foes="0000" cont="0"/>
+        <request index="3" response="0000" foes="0000" cont="0"/>
+    </junction>
+    <junction id="ramp2_meter" type="traffic_light" x="1350.00" y="135.00" incLanes="ramp2_app_0" intLanes=":ramp2_meter_0_0" shape="1350.31,135.09 1351.23,132.03 1349.71,134.84 1349.93,134.96 1350.00,134.99 1350.08,135.02 1350.18,135.05">
+        <request index="0" response="0" foes="0" cont="0"/>
+    </junction>
+
+    <connection from="main_merge1" to="main_sec2" fromLane="1" toLane="0" via=":ramp1_end_0_0" dir="s" state="M"/>
+    <connection from="main_merge1" to="main_sec2" fromLane="2" toLane="1" via=":ramp1_end_0_1" dir="s" state="M"/>
+    <connection from="main_merge1" to="main_sec2" fromLane="3" toLane="2" via=":ramp1_end_0_2" dir="s" state="M"/>
+    <connection from="main_merge2" to="main_sec3" fromLane="1" toLane="0" via=":ramp2_end_0_0" dir="s" state="M"/>
+    <connection from="main_merge2" to="main_sec3" fromLane="2" toLane="1" via=":ramp2_end_0_1" dir="s" state="M"/>
+    <connection from="main_merge2" to="main_sec3" fromLane="3" toLane="2" via=":ramp2_end_0_2" dir="s" state="M"/>
+    <connection from="main_sec1" to="main_merge1" fromLane="0" toLane="1" via=":ramp1_merge_1_0" dir="s" state="M"/>
+    <connection from="main_sec1" to="main_merge1" fromLane="1" toLane="2" via=":ramp1_merge_1_1" dir="s" state="M"/>
+    <connection from="main_sec1" to="main_merge1" fromLane="2" toLane="3" via=":ramp1_merge_1_2" dir="s" state="M"/>
+    <connection from="main_sec2" to="main_merge2" fromLane="0" toLane="1" via=":ramp2_merge_1_0" dir="s" state="M"/>
+    <connection from="main_sec2" to="main_merge2" fromLane="1" toLane="2" via=":ramp2_merge_1_1" dir="s" state="M"/>
+    <connection from="main_sec2" to="main_merge2" fromLane="2" toLane="3" via=":ramp2_merge_1_2" dir="s" state="M"/>
+    <connection from="ramp1_acc" to="main_merge1" fromLane="0" toLane="0" via=":ramp1_merge_0_0" dir="s" state="M"/>
+    <connection from="ramp1_app" to="ramp1_acc" fromLane="0" toLane="0" via=":ramp1_meter_0_0" tl="ramp1_meter" linkIndex="0" dir="s" state="O"/>
+    <connection from="ramp2_acc" to="main_merge2" fromLane="0" toLane="0" via=":ramp2_merge_0_0" dir="s" state="M"/>
+    <connection from="ramp2_app" to="ramp2_acc" fromLane="0" toLane="0" via=":ramp2_meter_0_0" tl="ramp2_meter" linkIndex="0" dir="s" state="O"/>
+
+    <connection from=":ramp1_end_0" to="main_sec2" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":ramp1_end_0" to="main_sec2" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":ramp1_end_0" to="main_sec2" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":ramp1_merge_0" to="main_merge1" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":ramp1_merge_1" to="main_merge1" fromLane="0" toLane="1" dir="s" state="M"/>
+    <connection from=":ramp1_merge_1" to="main_merge1" fromLane="1" toLane="2" dir="s" state="M"/>
+    <connection from=":ramp1_merge_1" to="main_merge1" fromLane="2" toLane="3" dir="s" state="M"/>
+    <connection from=":ramp1_meter_0" to="ramp1_acc" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":ramp2_end_0" to="main_sec3" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":ramp2_end_0" to="main_sec3" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":ramp2_end_0" to="main_sec3" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":ramp2_merge_0" to="main_merge2" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":ramp2_merge_1" to="main_merge2" fromLane="0" toLane="1" dir="s" state="M"/>
+    <connection from=":ramp2_merge_1" to="main_merge2" fromLane="1" toLane="2" dir="s" state="M"/>
+    <connection from=":ramp2_merge_1" to="main_merge2" fromLane="2" toLane="3" dir="s" state="M"/>
+    <connection from=":ramp2_meter_0" to="ramp2_acc" fromLane="0" toLane="0" dir="s" state="M"/>
+
+</net>
