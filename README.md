@@ -1,5 +1,7 @@
 # v2x-centralized-mpc
 
+[个人私有 GitHub 仓库](https://github.com/boyoung666/v2x-centralized-mpc)
+
 个人私有仓库：车路协同课程第一组集中式 MPC 项目。源代码、SUMO 路网、实验数据、报告和图表统一保存在本仓库，历史版本通过 Git 管理。
 
 # 《车路协同控制》课程项目
@@ -274,3 +276,5 @@ Windows 命令提示符（cmd）使用 `set V2X_INTEGRATION=1` 后再运行测�
 服务器配置使用 server.local.json（仅本机，已忽略），可以参考 server.example.json。也可设置 V2X_SERVER_HOST、V2X_SERVER_PORT、V2X_SERVER_USER、V2X_SERVER_PASSWORD 覆盖本地配置。密码不能写回源代码或提交记录。
 
 当前实验仍按用户要求暂停。恢复实验需要用户明确要求，不会因上传 GitHub 自动启动。
+
+历史标签：`archive/pre-geometry-fix-20261129` 保存修复前代码和报告；`archive/pre-learning-report-20261129` 保存图文学习报告改写前的旧稿。它们已替代原来的 E:/V2X_Control_backups 目录。
